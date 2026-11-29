@@ -11,14 +11,14 @@
       "location": "Wethersfield Wrestling Room",
       "grades": "3-8",
       "price": "$200-220",
-      "price_note": "",
-      "eligibility_note": "",
+      "price_note": "Register on Wethersfield Parks & Rec",
+      "eligibility_note": "Open to All CT Residents",
       "zip_placeholder": "06109",
       "status": "open",
       "data_file": "data/winter-signups.json",
       "created_at": "2026-09-19T00:00:00.000Z",
       "flyer_image": "",
-      "updated_at": "2026-11-15T18:00:18.334Z"
+      "updated_at": "2026-11-29T02:14:11.086Z"
     },
     {
       "id": "winsted-winter-2026-27",
