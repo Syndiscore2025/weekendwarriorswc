@@ -14,11 +14,14 @@
       "price_note": "Register and Pay @ https://rec.wethersfieldct.gov/webtrac/web/iteminfo.html?Module=AR&FMID=72330461",
       "eligibility_note": "Open to All CT Residents",
       "zip_placeholder": "06109",
-      "status": "open",
+      "status": "archived",
       "data_file": "data/winter-signups.json",
       "created_at": "2026-09-19T00:00:00.000Z",
       "flyer_image": "",
-      "updated_at": "2026-11-29T02:27:14.514Z"
+      "updated_at": "2026-11-29T02:27:14.514Z",
+      "archived_at": "2026-12-08T07:12:09.340Z",
+      "archive_file": "data/archive/wethersfield-winter-2026-27-signups.json",
+      "archived_count": 10
     },
     {
       "id": "winsted-winter-2026-27",
